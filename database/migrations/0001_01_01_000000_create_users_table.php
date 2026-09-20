@@ -17,6 +17,10 @@ return new class extends Migration
             $table->string('email')->unique();
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
+
+            // ✅ COLUMNA ROLE (necesaria para tu sistema y para los tests)
+            $table->string('role')->default('estudiante');
+
             $table->rememberToken();
             $table->timestamps();
         });
